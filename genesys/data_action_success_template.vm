@@ -1,0 +1,17 @@
+{
+  "requestId": "$esc.jsonString($rawResult.requestId)",
+  "found": $rawResult.found,
+  "customerId": "$esc.jsonString($rawResult.customerId)",
+  "customerName": "$esc.jsonString($rawResult.customerName)",
+  "maskedEmail": "$esc.jsonString($rawResult.maskedEmail)",
+  "tier": "$esc.jsonString($rawResult.tier)",
+  "billingStatus": "$esc.jsonString($rawResult.billingStatus)",
+  "duplicateCharge": $rawResult.duplicateCharge,
+  "refundEligible": $rawResult.refundEligible,
+  "lastInvoiceAmount": $rawResult.lastInvoiceAmount,
+  "recommendedAction": "$esc.jsonString($rawResult.recommendedAction)",
+  "riskFlag": $rawResult.riskFlag,
+  "escalationRequired": $rawResult.escalationRequired,
+  "escalationReason": "$esc.jsonString($rawResult.escalationReason)",
+  "agentSummary": "$esc.jsonString($rawResult.agentSummary)"
+}

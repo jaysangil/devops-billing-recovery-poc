@@ -1,0 +1,19 @@
+{
+  "type": "object",
+  "required": [
+    "customerEmail",
+    "issueType",
+    "channel"
+  ],
+  "properties": {
+    "customerEmail": {
+      "type": "string"
+    },
+    "issueType": {
+      "type": "string"
+    },
+    "channel": {
+      "type": "string"
+    }
+  }
+}

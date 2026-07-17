@@ -1,0 +1,5 @@
+{
+  "customerEmail": "${input.customerEmail}",
+  "issueType": "${input.issueType}",
+  "channel": "${input.channel}"
+}

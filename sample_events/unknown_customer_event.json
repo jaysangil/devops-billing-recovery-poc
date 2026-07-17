@@ -1,0 +1,5 @@
+﻿{
+  "customerEmail": "unknown@example.com",
+  "issueType": "billing_refund",
+  "channel": "web_messaging"
+}

@@ -1,0 +1,17 @@
+﻿REQUIRED_RESPONSE_KEYS = {
+    "requestId",
+    "found",
+    "customerId",
+    "customerName",
+    "maskedEmail",
+    "tier",
+    "billingStatus",
+    "duplicateCharge",
+    "refundEligible",
+    "lastInvoiceAmount",
+    "recommendedAction",
+    "riskFlag",
+    "escalationRequired",
+    "escalationReason",
+    "agentSummary",
+}

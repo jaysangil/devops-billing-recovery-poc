@@ -1,0 +1,50 @@
+{
+  "type": "object",
+  "properties": {
+    "requestId": {
+      "type": "string"
+    },
+    "found": {
+      "type": "boolean"
+    },
+    "customerId": {
+      "type": "string"
+    },
+    "customerName": {
+      "type": "string"
+    },
+    "maskedEmail": {
+      "type": "string"
+    },
+    "tier": {
+      "type": "string"
+    },
+    "billingStatus": {
+      "type": "string"
+    },
+    "duplicateCharge": {
+      "type": "boolean"
+    },
+    "refundEligible": {
+      "type": "boolean"
+    },
+    "lastInvoiceAmount": {
+      "type": "number"
+    },
+    "recommendedAction": {
+      "type": "string"
+    },
+    "riskFlag": {
+      "type": "boolean"
+    },
+    "escalationRequired": {
+      "type": "boolean"
+    },
+    "escalationReason": {
+      "type": "string"
+    },
+    "agentSummary": {
+      "type": "string"
+    }
+  }
+}
